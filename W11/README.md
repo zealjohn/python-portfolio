@@ -4,6 +4,7 @@
 - **本週目標**：（用 1～2 句話說明這支程式在做什麼）
 - **執行畫面 / 圖表 / 網頁連結**：
 （請在 GitHub 網頁編輯模式，直接 Ctrl+V 貼上終端機截圖或圖表；W09 後可貼上 Streamlit 網址）
+<img width="1197" height="675" alt="image" src="https://github.com/user-attachments/assets/1745707b-0ba0-4333-bf21-de47959b1384" />
 
 ## 2. 本週核心觀察與 Challenge
 - **我的數據觀察 / 測試結果**：
@@ -19,3 +20,4 @@
 ## 4. 本週反思（Reflection）
 1. （回答投影片上的第 1 題）
 2. （回答投影片上的第 2 題）
+
