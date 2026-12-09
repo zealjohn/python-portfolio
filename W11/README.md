@@ -1,14 +1,13 @@
-# W0X｜本週作品名稱
+<img width="563" height="420" alt="image" src="https://github.com/user-attachments/assets/9a9301f0-5b0e-46c7-a7bb-b27dbf7f300e" /># W11｜Dashboard 儀表板
 
 ## 1. 作品簡介與執行結果
-- **本週目標**：（用 1～2 句話說明這支程式在做什麼）
+- **本週目標**：把資料摘要、圖表與明細，整合在同一個畫面
 - **執行畫面 / 圖表 / 網頁連結**：
 <<<<<<< HEAD
 （請在此直接按 Ctrl+V 貼上終端機執行截圖、圖表，或貼上 Streamlit 網址）
-=======
-（請在 GitHub 網頁編輯模式，直接 Ctrl+V 貼上終端機截圖或圖表；W09 後可貼上 Streamlit 網址）
-<img width="1197" height="675" alt="image" src="https://github.com/user-attachments/assets/1745707b-0ba0-4333-bf21-de47959b1384" />
->>>>>>> dbdaa4f16d6dbb31074fbe35291219014fa31064
+<img width="563" height="420" alt="image" src="https://github.com/user-attachments/assets/99b4295c-8e8a-40f7-98dc-c26cf0a896bc" />
+<img width="368" height="387" alt="image" src="https://github.com/user-attachments/assets/ad0a0e66-2bdb-45c5-a422-c6e476a5be27" />
+
 
 ## 2. 本週核心觀察與 Challenge
 - **我的數據觀察 / 測試結果**：
